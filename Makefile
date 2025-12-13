@@ -1,6 +1,6 @@
 CXX := g++
 CXXFLAGS := -std=c++17 -Wall -Wextra -g
-TARGET := type 
+TARGET := lower 
 
 SRC := $(wildcard *.cpp)
 OBJ := $(SRC:.cpp=.o)
