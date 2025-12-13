@@ -7,13 +7,13 @@ OBJ := $(SRC:.cpp=.o)
 
 .PHONY: all clean
 
-all: $(TARGET)
+all: $(TARGET) 
 
 $(TARGET): $(OBJ)
-	$(CPP) $(CPPFLAGS) -o $@ $^
+	$(CXX) $(CXXFLAGS) -o $@ $^
 
 %.o: %.c
-	$(CPP) $(CPPFLAGS) -c $< -o $@
+	$(CXX) $(CXXFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJ) $(TARGET) 
